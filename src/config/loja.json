@@ -1,0 +1,22 @@
+{
+  "nome": "DGM GAMES",
+  "slogan": "Sua próxima fase começa aqui.",
+  "whatsappNumero": "",
+  "cupom": {
+    "codigo": "FIMDEANO",
+    "descontoPercentual": 12,
+    "validade": "2026-12-21"
+  },
+  "mensagens": {
+    "pedido": "Olá! Quero consultar a disponibilidade deste jogo na {loja}.",
+    "promocao": "Confira a promoção da {loja}: use o cupom {cupom} para obter {desconto}% adicionais até {validade}."
+  },
+  "catalogo": {
+    "aviso": "Catálogo aguardando os dados oficiais dos jogos. Preços, plataformas e disponibilidade devem ser revisados antes da publicação."
+  },
+  "ativacaoEntrega": {
+    "confirmado": false,
+    "texto": "As informações sobre ativação e entrega serão fornecidas pelo atendimento. Consulte as condições antes de concluir qualquer pedido."
+  },
+  "condicoes": "O desconto do cupom é calculado sobre o preço promocional cadastrado. Confirme disponibilidade e condições diretamente com o atendimento."
+}
